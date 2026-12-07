@@ -1,16 +1,30 @@
-## Hi there 👋
+## Isaac Vinícius
 
-<!--
-**gitIsaacVinicius/gitIsaacVinicius** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Desenvolvedor de Software
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-3c0b0e?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/isaac-vinicius-araujo)
 
-Here are some ideas to get you started:
+- Analista e Desenvolvedor de Sistemas.
+- Em busca de uma posição efetiva como Desenvolvedor Full-Stack ou Back-End.
+- Aprendendo mais sobre Docker.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Minhas Skills
+**Aplicações e dados**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-3c0b0e?style=for-the-badge&logo=javascript&logoColor=d07e59)
+![TypeScript](https://img.shields.io/badge/TypeScript-3c0b0e?style=for-the-badge&logo=typescript&logoColor=d07e59)
+![React Native](https://img.shields.io/badge/React_Native-3c0b0e?style=for-the-badge&logo=react&logoColor=d07e59)
+![NodeJS](https://img.shields.io/badge/node.js-3c0b0e?style=for-the-badge&logo=node.js&logoColor=d07e59)
+![MySQL](https://img.shields.io/badge/MySQL-3c0b0e?style=for-the-badge&logo=mysql&logoColor=d07e59)
+![Java](https://img.shields.io/badge/java-3c0b0e.svg?style=for-the-badge&logo=openjdk&logoColor=d07e59)
+![Spring](https://img.shields.io/badge/spring-3c0b0e.svg?style=for-the-badge&logo=spring&logoColor=d07e59)
+
+**DevOps**
+
+![Git](https://img.shields.io/badge/-Git-3c0b0e?style=for-the-badge&logo=git&logoColor=d07e59)
+![GitHub](https://img.shields.io/badge/-GitHub-3c0b0e?style=for-the-badge&logo=github&logoColor=d07e59)
+
+**Ferramentas de desenvolvimento**
+
+![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-3c0b0e?style=for-the-badge)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-3c0b0e.svg?style=for-the-badge&logo=intellij-idea&logoColor=d07e59)
+![Antigravity](https://img.shields.io/badge/-Antigravity-3c0b0e?style=for-the-badge)
