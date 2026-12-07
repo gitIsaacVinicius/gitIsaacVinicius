@@ -25,6 +25,9 @@
 
 **Ferramentas de desenvolvimento**
 
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-3c0b0e?style=for-the-badge)
+![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-3c0b0e?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-3c0b0e.svg?style=for-the-badge&logo=intellij-idea&logoColor=d07e59)
-![Antigravity](https://img.shields.io/badge/-Antigravity-3c0b0e?style=for-the-badge)
+
+**Assistentes de Inteligência Artificial**
+
+![Google Gemini](https://img.shields.io/badge/google%20gemini-3c0b0e.svg?style=for-the-badge&logo=google%20gemini&logoColor=d07e59)
