@@ -1,7 +1,8 @@
 ## Isaac Vinícius
 
 ### Desenvolvedor de Software
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-3c0b0e?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/isaac-vinicius-araujo)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-3c0b0e?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isaac-vinicius-araujo/)
 
 - Analista e Desenvolvedor de Sistemas.
 - Em busca de uma posição efetiva como Desenvolvedor Full-Stack ou Back-End.
